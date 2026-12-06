@@ -19,10 +19,6 @@ Tiny Dev Studio
 Charlottenburger Str. 5A, 13086, Berlin
 Deutschland
 
-## EU-Streitschlichtung
-Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit: https://ec.europa.eu/consumers/odr/.
-Unsere E-Mail-Adresse finden Sie oben im Impressum.
-
 ## Verbraucherstreitbeilegung / Universalschlichtungsstelle
 Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
 
