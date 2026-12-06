@@ -1,23 +1,19 @@
 # Impressum
 
 ## Angaben gemäß § 5 DDG
-Gustavo Machado Soares
-Tiny Dev Studio
-Charlottenburger Str. 5A, 13086, Berlin
-Deutschland
+Gustavo Machado Soares  
+Tiny Dev Studio  
+Charlottenburger Str. 5A  
+13086 Berlin, Deutschland  
 
 ## Kontakt
-E-Mail: rogueresistance0@gmail.com
-
-## Umsatzsteuer-ID
-Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:
-[Your USt-IdNr., e.g., DE123456789]
+Telefon: [Your Phone Number]  
+E-Mail: rogueresistance0@gmail.com  
 
 ## Redaktionell verantwortlich
-Gustavo Machado Soares
-Tiny Dev Studio
-Charlottenburger Str. 5A, 13086, Berlin
-Deutschland
+Gustavo Machado Soares  
+Charlottenburger Str. 5A  
+13086 Berlin, Deutschland  
 
 ## Verbraucherstreitbeilegung / Universalschlichtungsstelle
 Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
